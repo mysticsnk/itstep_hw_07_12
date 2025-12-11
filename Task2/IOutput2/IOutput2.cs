@@ -1,4 +1,4 @@
-namespace Task2.IOutput;
+namespace Task2.IOutput2;
 
 public interface IOutput2
 {

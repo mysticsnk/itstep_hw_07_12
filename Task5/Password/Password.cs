@@ -1,14 +1,23 @@
-namespace Task5.Validators;
+namespace Task5.Password;
 using Task5.IValidate;
 
 public class Password : IValidate
 {
-    private string _password;
     
+    private string _currentPassword;
+    public string CurrentPassword
+    {
+        get  => _currentPassword;
+        set
+        {
+            Validate(value);
+            _currentPassword = value;
+        }
+    }
+
     public Password(string password)
     {
-        Validate(password);
-        _password = password;
+        CurrentPassword = password;
     }
     
     public void Validate(string password)

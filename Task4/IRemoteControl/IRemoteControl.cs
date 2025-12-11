@@ -1,4 +1,10 @@
-namespace Task4;
+namespace Task4.IRemoteControl;
+
+public enum ApplianceState
+{
+    On,
+    Off
+}
 
 public interface IRemoteControl
 {
